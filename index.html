@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recogida de Basura Rural 2026</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+    <header class="bg-emerald-600 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <i data-lucide="truck" class="w-8 h-8 text-emerald-200"></i>
+                <div>
+                    <h1 class="text-xl font-bold tracking-tight">Planificación de Basura Rural</h1>
+                    <p class="text-xs text-emerald-100 font-medium">Puntos de Actuación 2026</p>
+                </div>
+            </div>
+            <button id="btnShortcut" class="w-full sm:w-auto bg-white text-emerald-700 hover:bg-emerald-50 font-semibold px-4 py-2 rounded-xl shadow transition duration-200 flex items-center justify-center gap-2 text-sm cursor-pointer">
+                <i data-lucide="smartphone" class="w-4 h-4"></i>
+                Añadir al Teléfono
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-5xl w-full mx-auto px-4 py-6 grid md:grid-cols-2 gap-6">
+
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden flex flex-col">
+            <div class="bg-slate-900 text-white p-4 flex items-center justify-between">
+                <h2 class="text-lg font-bold tracking-wide flex items-center gap-2">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-emerald-400"></i> SANTIANES
+                </h2>
+                <span class="bg-slate-800 text-slate-400 text-xs px-2.5 py-1 rounded-full font-mono">ZONA 01</span>
+            </div>
+            
+            <div class="p-4 space-y-6 flex-grow">
+                <div>
+                    <div class="flex items-center gap-2 mb-3 pb-1 border-b border-slate-100">
+                        <i data-lucide="car" class="w-4 h-4 text-amber-500"></i>
+                        <h3 class="font-bold text-slate-700 text-sm tracking-wide">VEHÍCULO: TOYOTA</h3>
+                    </div>
+                    <ul class="grid grid-cols-1 gap-2 text-sm">
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Tresmonte</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Huertona Callejón</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Ardines para Sebreñu</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Ardines área</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Cabaña 1º derecha</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="flex items-center gap-2 mb-3 pb-1 border-b border-slate-100">
+                        <i data-lucide="truck" class="w-4 h-4 text-blue-500"></i>
+                        <h3 class="font-bold text-slate-700 text-sm tracking-wide">VEHÍCULO: COMPACAR</h3>
+                    </div>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Santianes dentro</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Calabrez cuadra</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Pesquera para arriba</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Sardeu abajo</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Arduela</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> La Granda</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> C.A. Molino</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> San Miguel cuadra</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Casares</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Noceu iglesia y gas</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Cueves gocheru e invernadero</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Invernadero del Alisal</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Iglesia Xuncu</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden flex flex-col">
+            <div class="bg-slate-900 text-white p-4 flex items-center justify-between">
+                <h2 class="text-lg font-bold tracking-wide flex items-center gap-2">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-emerald-400"></i> CUERRES
+                </h2>
+                <span class="bg-slate-800 text-slate-400 text-xs px-2.5 py-1 rounded-full font-mono">ZONA 02</span>
+            </div>
+            
+            <div class="p-4 space-y-6 flex-grow">
+                <div>
+                    <div class="flex items-center gap-2 mb-3 pb-1 border-b border-slate-100">
+                        <i data-lucide="car" class="w-4 h-4 text-amber-500"></i>
+                        <h3 class="font-bold text-slate-700 text-sm tracking-wide">VEHÍCULO: TOYOTA</h3>
+                    </div>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Garlía</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Caxigosa</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Peruyal</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Arón</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="flex items-center gap-2 mb-3 pb-1 border-b border-slate-100">
+                        <i data-lucide="truck" class="w-4 h-4 text-blue-500"></i>
+                        <h3 class="font-bold text-slate-700 text-sm tracking-wide">VEHÍCULO: COMPACAR</h3>
+                    </div>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Villalen, área recreativa</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Cementerio Meluerda</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Lavadero de Collera</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Romeca, toral, barqueras</li>
+                        <li class="flex flex-col p-2 rounded-lg bg-emerald-50/50 border border-emerald-100 col-span-1 sm:col-span-2">
+                            <span class="font-semibold text-emerald-900 flex items-center gap-1"><i data-lucide="map" class="w-3.5 h-3.5"></i> Terenes</span>
+                            <span class="text-xs text-emerald-700 pl-4">Faro • Pueblo • Aparcamiento</span>
+                        </li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Abeu</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Forniellu, cem. S. Esteban</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Berbes</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Alea bar</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Linares cont. arriba</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Vega Linares</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Torre el de Ramón</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Pandu, el de Iván</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Cruce del Carmen</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Peridiella</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Sebeñu por abajo</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Boscón</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Fresnu, Aramburu</li>
+                        <li class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-50 hover:bg-slate-100/70 transition"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i> Cementerio del Carmen</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="instructionModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-2xl shadow-xl max-w-md w-full p-6 animate-in fade-in zoom-in-95 duration-200">
+            <div class="flex justify-between items-start mb-4">
+                <h4 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                    <i data-lucide="help-circle" class="text-emerald-600 w-5 h-5"></i> Añadir a la pantalla
+                </h4>
+                <button id="closeModal" class="text-slate-400 hover:text-slate-600 p-1 rounded-lg hover:bg-slate-100 cursor-pointer">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="space-y-4 text-sm text-slate-600">
+                <p>Para tener esta página siempre a mano en tu teléfono como una aplicación, sigue estos pasos según tu dispositivo:</p>
+                
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 flex items-center gap-1.5 mb-1">
+                        <i data-lucide="smartphone" class="w-4 h-4 text-blue-600"></i> En Android (Chrome)
+                    </p>
+                    <p>Toca el icono de los <strong>tres puntos (⋮)</strong> arriba a la derecha y selecciona <strong>"Añadir a la pantalla de inicio"</strong> o "Instalar aplicación".</p>
+                </div>
+
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 flex items-center gap-1.5 mb-1">
+                        <i data-lucide="apple" class="w-4 h-4 text-slate-800"></i> En iPhone (Safari)
+                    </p>
+                    <p>Toca el botón de <strong>Compartir</strong> <span class="px-1.5 py-0.5 bg-slate-200 rounded text-xs">⎋</span> (abajo en el centro) y desplázate hasta elegir <strong>"Añadir a la pantalla de inicio"</strong>.</p>
+                </div>
+            </div>
+            <button id="btnAcceptModal" class="mt-5 w-full bg-emerald-600 hover:bg-emerald-700 text-white font-medium py-2.5 rounded-xl shadow transition cursor-pointer">Entendido</button>
+        </div>
+    </div>
+
+    <footer class="bg-slate-900 text-slate-400 text-center py-4 border-t border-slate-800 text-xs">
+        <p>&copy; 2026 Planificación de Recogida Rural. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Inicializar iconos de Lucide
+        lucide.createIcons();
+
+        let deferredPrompt;
+        const btnShortcut = document.getElementById('btnShortcut');
+        const modal = document.getElementById('instructionModal');
+        const closeModal = document.getElementById('closeModal');
+        const btnAcceptModal = document.getElementById('btnAcceptModal');
+
+        // Captura el evento nativo de instalación si el navegador/SO lo soporta
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            // Cambiar el diseño del botón para indicar que es de instalación automática directa
+            btnShortcut.innerHTML = `<i data-lucide="download-cloud" class="w-4 h-4"></i> Instalar Aplicación`;
+            lucide.createIcons();
+        });
+
+        // Evento al hacer clic en el botón
+        btnShortcut.addEventListener('click', async () => {
+            if (deferredPrompt) {
+                // Si el navegador soporta la instalación directa controlada por código
+                deferredPrompt.prompt();
+                const { outcome } = await deferredPrompt.userChoice;
+                if (outcome === 'accepted') {
+                    console.log('El usuario aceptó la instalación.');
+                }
+                deferredPrompt = null;
+            } else {
+                // Si no es soportado (Safari iOS o navegadores de escritorio sin PWA activa), muestra instrucciones precisas
+                modal.classList.remove('hidden');
+            }
+        });
+
+        // Cerrar el modal de asistencia
+        const hideModal = () => modal.classList.add('hidden');
+        closeModal.addEventListener('click', hideModal);
+        btnAcceptModal.addEventListener('click', hideModal);
+        modal.addEventListener('click', (e) => { if (e.target === modal) hideModal(); });
+    </script>
+</body>
+</html>
